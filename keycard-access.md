@@ -1,0 +1,50 @@
+# 02 — KEYCARD ACCESS
+
+<sub>PHYSICAL CONTROL · PREVENTATIVE CONTROL</sub>
+
+![Keycard access control](https://images.unsplash.com/photo-1558008258-3256797b43f3?auto=format&fit=crop&w=1400&q=85)
+
+## ระบบควบคุมการเข้าออกด้วยคีย์การ์ด
+
+### What is Keycard Access?
+
+Keycard Access is an electronic access control system that uses a card or credential to verify permission before allowing someone to enter a restricted area.
+
+**Keycard Access คือ** ระบบควบคุมการเข้าออกพื้นที่โดยใช้บัตรที่มีข้อมูลประจำตัวเพื่อยืนยันสิทธิ์ก่อนปลดล็อกประตู ช่วยจำกัดการเข้าถึงเฉพาะบุคคลที่ได้รับอนุญาต
+
+## Classification
+
+| Category | Classification |
+|---|---|
+| **Type of Security Control** | Physical Control |
+| **Control Function** | Preventative Control |
+
+### 1. Physical Control
+
+Keycard Access จัดเป็น Physical Control เพราะเป็นมาตรการที่ใช้ควบคุมและป้องกันการเข้าถึงสถานที่หรือพื้นที่ทางกายภาพ เช่น อาคาร ห้องปฏิบัติการ และห้องที่จำกัดสิทธิ์เข้าใช้งาน
+
+### 2. Preventative Control
+
+Keycard Access จัดเป็น Preventative Control เพราะช่วยป้องกันบุคคลที่ไม่ได้รับอนุญาตไม่ให้เข้าสู่พื้นที่ โดยระบบจะตรวจสอบสิทธิ์ของบัตรก่อนอนุญาตให้เปิดประตู
+
+## How Does It Work?
+
+1. **Present Card** — ผู้ใช้นำคีย์การ์ดไปแตะเครื่องอ่านบัตร
+2. **Verify** — ระบบตรวจสอบข้อมูลและสิทธิ์ของบัตร
+3. **Authorize / Deny** — ระบบอนุญาตหรือปฏิเสธการเข้าใช้งาน
+4. **Unlock** — หากได้รับอนุญาต ระบบจะปลดล็อกประตู
+
+## Common Locations
+
+- Office buildings — อาคารสำนักงาน
+- Dormitories — หอพัก
+- Laboratories — ห้องปฏิบัติการ
+- Restricted areas — พื้นที่จำกัดสิทธิ์
+
+## Conclusion
+
+Keycard Access เป็น Physical Control ที่มีหน้าที่หลักเป็น Preventative Control เพราะใช้ควบคุมการเข้าถึงสถานที่จริง และป้องกันบุคคลที่ไม่มีสิทธิ์ไม่ให้เข้าสู่พื้นที่ที่กำหนด
+
+---
+
+[← กลับหน้าหลัก](README.md) · [← หัวข้อก่อนหน้า: Antivirus](antivirus.md)
