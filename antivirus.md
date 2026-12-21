@@ -46,7 +46,17 @@ Antivirus เป็น Technical Control ที่มีหน้าที่ห
 
 [หัวข้อถัดไป: Keycard Access →](keycard-access.md)
 
+---
+
 ## สมาชิกภายในกลุ่ม MairiMaishi
-ณัฐนันท์ หรรษ์ทวิบุตร 6730200499 [Antivirus_499](https://piklnwza.github.io/antivirus), [Keycard-Accesss_499](https://piklnwza.github.io/keycard-access)
-พรชัย พุทธเกิด 6730200626 [Antivirus_626](https://phonchaip-rgb.github.io/antivirus), [Keycard-Accesss_626](https://phonchaip-rgb.github.io/keycard-access)
-สหณัฐ ศิริตันหยง 6730200740 [Antivirus_740](https://kimitomx.github.io/antivirus), [Keycard-Accesss_740](https://kimitomx.github.io/keycard-access)
+
+| No. | ชื่อ - นามสกุล | รหัสนักศึกษา | Antivirus | Keycard Access |
+|:---:|---|:---:|:---:|:---:|
+| 01 | ณัฐนันท์ หรรษ์ทวิบุตร | 6730200499 | [Antivirus_499](https://piklnwza.github.io/antivirus) | [Keycard-Access_499](https://piklnwza.github.io/keycard-access) |
+| 02 | พรชัย พุทธเกิด | 6730200626 | [Antivirus_626](https://phonchaip-rgb.github.io/antivirus) | [Keycard-Access_626](https://phonchaip-rgb.github.io/keycard-access) |
+| 03 | สหณัฐ ศิริตันหยง | 6730200740 | [Antivirus_740](https://kimitomx.github.io/antivirus) | [Keycard-Access_740](https://kimitomx.github.io/keycard-access) |
+
+---
+
+**Group:** MairiMaishi  
+**Project:** Security Controls in Daily Life
