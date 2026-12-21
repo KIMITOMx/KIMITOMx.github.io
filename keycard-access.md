@@ -2,8 +2,6 @@
 
 <sub>PHYSICAL CONTROL · PREVENTATIVE CONTROL</sub>
 
-![Keycard access control](https://images.unsplash.com/photo-1558008258-3256797b43f3?auto=format&fit=crop&w=1400&q=85)
-
 ## ระบบควบคุมการเข้าออกด้วยคีย์การ์ด
 
 ### What is Keycard Access?
@@ -47,4 +45,4 @@ Keycard Access เป็น Physical Control ที่มีหน้าที�
 
 ---
 
-[← กลับหน้าหลัก](README.md) · [← หัวข้อก่อนหน้า: Antivirus](antivirus.md)
+[← หัวข้อก่อนหน้า: Antivirus](antivirus.md)
