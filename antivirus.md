@@ -50,7 +50,7 @@ Antivirus เป็น Technical Control ที่มีหน้าที่ห
 
 ## สมาชิกภายในกลุ่ม MairiMaishi
 
-![Antivirus](../images/Antivirus.jpg)
+![Antivirus](./images/Antivirus.jpg)
 
 | No. | ชื่อ - นามสกุล | รหัสนักศึกษา | Antivirus | Keycard Access |
 |:---:|---|:---:|:---:|:---:|
