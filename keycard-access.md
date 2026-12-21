@@ -51,7 +51,7 @@ Keycard Access เป็น Physical Control ที่มีหน้าที�
 
 ## สมาชิกภายในกลุ่ม MairiMaishi
 
-![Keycard-Access](./images/Keycrad-Access.jpg)
+![Keycard-Access](./images/Keycard-Access.jpg)
 
 | No. | ชื่อ - นามสกุล | รหัสนักศึกษา | Antivirus | Keycard Access |
 |:---:|---|:---:|:---:|:---:|
