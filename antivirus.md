@@ -2,8 +2,6 @@
 
 <sub>TECHNICAL CONTROL · PREVENTATIVE CONTROL</sub>
 
-![Antivirus protection](https://images.unsplash.com/photo-1563013544-824ae1b704d3?auto=format&fit=crop&w=1400&q=85)
-
 ## โปรแกรมป้องกันไวรัสและมัลแวร์
 
 ### What is Antivirus?
@@ -46,4 +44,4 @@ Antivirus เป็น Technical Control ที่มีหน้าที่ห
 
 ---
 
-[← กลับหน้าหลัก](README.md) · [หัวข้อถัดไป: Keycard Access →](keycard-access.md)
+[หัวข้อถัดไป: Keycard Access →](keycard-access.md)
