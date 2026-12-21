@@ -50,6 +50,8 @@ Antivirus เป็น Technical Control ที่มีหน้าที่ห
 
 ## สมาชิกภายในกลุ่ม MairiMaishi
 
+![Antivirus](../images/Antivirus.jpg)
+
 | No. | ชื่อ - นามสกุล | รหัสนักศึกษา | Antivirus | Keycard Access |
 |:---:|---|:---:|:---:|:---:|
 | 01 | ณัฐนันท์ หรรษ์ทวิบุตร | 6730200499 | [Antivirus_499](https://piklnwza.github.io/antivirus) | [Keycard-Access_499](https://piklnwza.github.io/keycard-access) |
